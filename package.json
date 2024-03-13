@@ -4,8 +4,10 @@
         "build": "esbuild --bundle --minify --platform=node --target=node18 --outdir=build index.js",
         "export": "cd build && zip index.js.zip index.js"
     },
+    "devDependencies": {
+        "esbuild": "^0.20.1"
+    },
     "dependencies": {
-        "esbuild": "^0.20.1",
         "pdf-lib": "^1.17.1"
     }
 }
