@@ -5,7 +5,7 @@
         "export": "cd build && zip index.js.zip index.js"
     },
     "devDependencies": {
-        "esbuild": "^0.25.0"
+        "esbuild": "^0.28.1"
     },
     "dependencies": {
         "pdf-lib": "^1.17.1"
